@@ -1,0 +1,8 @@
+{
+  "id": 3,
+  "userEmail": "rana@gmail.com",
+  "totalAmount": 0,
+  "orderDate": "2025-07-31T16:04:55.7851081",
+  "status": "FAILED: [503] during [POST] to [http://wallet-service/api/wallet/process-payment?userEmail=rana%40gmail.com&amount=300.00] [WalletClient#processPayment(String,BigDecimal)]: [Load balancer does not contain an instance for the service wallet-service]",
+  "items": null
+}

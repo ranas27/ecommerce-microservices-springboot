@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "userEmail": "rana@gmail.com",
+  "totalAmount": 0,
+  "orderDate": "2025-07-31T15:49:48.9886469",
+  "status": "FAILED: Cart not found",
+  "items": null
+}

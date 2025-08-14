@@ -1,0 +1,38 @@
+### Create a product
+#POST http://localhost:8089/api/shop/products
+#Content-Type: application/json
+POST http://localhost:8089/api/shop/products?name=Test%20Product&description=hello%20fujrj%20product&price=100.0&quantity=10
+Content-Type: application/x-www-form-urlencoded
+//{
+//  "name": "Test Product",
+//  "description": "hello fujrj product",
+//  "price": 100.0,
+//  "stock": 10
+//}
+
+
+
+
+
+
+
+###Check stock
+GET http://localhost:8089/api/inventory/check-stock/5?quantity=10
+Content-Type: application/json
+
+###deduct stock
+POST http://localhost:8089/api/inventory/deduct-stock/5?quantity=5
+Content-Type: application/json
+
+###Check stock
+GET http://localhost:8089/api/inventory/check-stock/5?quantity=5
+Content-Type: application/json
+
+###create cart
+POST http://localhost:8089/api/shop/cart
+
+###Add Cart
+POST http://localhost:8089/api/shop/cart/add?cartId=3&productId=6&quantity=3
+
+###order
+POST http://localhost:8089/api/shop/orders?cartId=3&userEmail=rana@gmail.com
